@@ -93,22 +93,31 @@ Staff submit a ticket token through the staff scan interface. The application re
 
 ## Screenshots
 
-No application UI screenshot images are currently stored in the repository. Add PNG files under `docs/screenshots/` after capturing the local application, then update this section.
+Screenshots below show the current customer, staff, and admin interfaces using local demo data.
 
-| Screen | Suggested source page |
+### Customer experience
+
+| Storefront | Movie catalog |
 | --- | --- |
-| Home page | `/` |
-| Movie catalog | `/movies` |
-| Seat selection | `/showtimes/{showtime}` |
-| Booking confirmation | `/bookings/{reference}/confirmed` |
-| Staff showtime dashboard | `/staff` |
-| Ticket scanning | `/staff/scan` |
-| Administrator dashboard | `/admin` |
-| Booking management | `/admin/bookings` |
-| Payment management | `/admin/payments` |
-| Reports | `/admin/reports` |
+| ![CineBook customer storefront](docs/screenshots/cinebook%20dashboard.png) | ![CineBook movie catalog](docs/screenshots/cinebook%20Movies.png) |
 
-Recommended capture format: a consistent 1440 x 900 browser viewport, PNG format, and no API keys or customer personal data in the frame.
+| Showtime seat selection | Seats held for checkout |
+| --- | --- |
+| ![CineBook showtime seat selection](docs/screenshots/cinebook%20shotimes.png) | ![CineBook checkout hold](docs/screenshots/cinebook%20checkout.png) |
+
+### Staff
+
+![CineBook staff dashboard showing no shows scheduled for the displayed day](docs/screenshots/staff%20Dashboard.png)
+
+### Administration
+
+| Admin dashboard | Movie management |
+| --- | --- |
+| ![CineBook admin dashboard](docs/screenshots/admin%20Dashboard.png) | ![CineBook admin movie library](docs/screenshots/admin%20movies.png) |
+
+![CineBook cinema and screen management](docs/screenshots/admin%20screens.png)
+
+The Stripe-hosted checkout screenshot is not included because it displays an email address. Redact personal information before publishing that image.
 
 ## Project Structure
 
